@@ -22,4 +22,4 @@ Full-stack and AI software engineer building production web apps, backend APIs, 
 
 ### Contact
 
-[sofoniaselala@outlook.com](mailto:sofoniaselala@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/sofoniaselala/) | [Email](mailto:sofoniaselala@outlook.com)
